@@ -1,0 +1,42 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: mag_low, datatype: float64}
+# - {name: mag_high, datatype: float64}
+# - {name: mag_center, datatype: float64}
+# - {name: log_density, datatype: float64}
+# - {name: area_deg2, datatype: int64}
+# - {name: n_galaxies, datatype: int64}
+# - {name: density_published, datatype: float64}
+# meta: !!omap
+# - {author: Yasuda et al.}
+# - {year: 2001}
+# - {field: SDSS Northern Equatorial Stripe}
+# - {filter: SDSS r*}
+# - {source_url: 'https://arxiv.org/pdf/astro-ph/0105545#page=44'}
+# - {source_table: 2}
+# - {source_method: Transcribed from the published numeric table.}
+# - {log_density_unit: log10(galaxies per 0.5 mag bin per square degree)}
+# schema: astropy-2.0
+mag_low mag_high mag_center log_density area_deg2 n_galaxies density_published
+11.0 11.5 11.25 -1.744727494896694 228 4 0.018
+11.5 12.0 11.75 -1.8860566476931633 228 3 0.013
+12.0 12.5 12.25 -1.585026652029182 228 6 0.026
+12.5 13.0 12.75 -0.9956786262173574 228 23 0.101
+13.0 13.5 13.25 -0.9100948885606021 228 28 0.123
+13.5 14.0 13.75 -0.494850021680094 228 73 0.32
+14.0 14.5 14.25 -0.2865094569060575 228 118 0.517
+14.5 15.0 14.75 0.13987908640123647 228 315 1.38
+15.0 15.5 15.25 0.40312052117581787 228 577 2.53
+15.5 16.0 15.75 0.8088858673598122 283 1819 6.44
+16.0 16.5 16.25 1.0334237554869496 283 3050 10.8
+16.5 17.0 16.75 1.2966651902615312 283 5607 19.8
+17.0 17.5 17.25 1.5717088318086876 283 10532 37.3
+17.5 18.0 17.75 1.8095597146352678 283 18239 64.5
+18.0 18.5 18.25 2.0538464268522527 149 16890 113.2
+18.5 19.0 18.75 2.295347148333618 149 29443 197.4
+19.0 19.5 19.25 2.5269850685599957 149 50206 336.5
+19.5 20.0 19.75 2.7311050512159203 149 80324 538.4
+20.0 20.5 20.25 2.9169274661129925 149 123213 825.9
+20.5 21.0 20.75 3.084933574936716 149 181428 1216.0
+21.0 21.5 21.25 3.2113875529368587 149 242743 1627.0

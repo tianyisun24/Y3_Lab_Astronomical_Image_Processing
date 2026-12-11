@@ -1,0 +1,38 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: mag_low, datatype: float64}
+# - {name: mag_high, datatype: float64}
+# - {name: mag_center, datatype: float64}
+# - {name: log_density, datatype: float64}
+# - {name: log_density_raw, datatype: float64}
+# meta: !!omap
+# - {author: Kashikawa et al.}
+# - {year: 2004}
+# - {field: Subaru Deep Field}
+# - {filter: Subaru R}
+# - {source_url: 'https://arxiv.org/pdf/astro-ph/0410005#page=7'}
+# - {source_table: 2}
+# - {source_method: Transcribed from the published numeric table.}
+# - {log_density_unit: log10(galaxies per 0.5 mag bin per square degree)}
+# schema: astropy-2.0
+mag_low mag_high mag_center log_density log_density_raw
+18.0 18.5 18.25 2.169 2.35
+18.5 19.0 18.75 2.269 2.597
+19.0 19.5 19.25 2.291 2.695
+19.5 20.0 19.75 2.597 2.868
+20.0 20.5 20.25 2.812 2.99
+20.5 21.0 20.75 3.055 3.175
+21.0 21.5 21.25 3.279 3.361
+21.5 22.0 21.75 3.477 3.544
+22.0 22.5 22.25 3.698 3.743
+22.5 23.0 22.75 3.891 3.918
+23.0 23.5 23.25 4.068 4.087
+23.5 24.0 23.75 4.293 4.29
+24.0 24.5 24.25 4.498 4.48
+24.5 25.0 24.75 4.674 4.649
+25.0 25.5 25.25 4.807 4.77
+25.5 26.0 25.75 4.942 4.871
+26.0 26.5 26.25 5.089 4.94
+26.5 27.0 26.75 5.246 4.981
+27.0 27.5 27.25 5.357 4.966
